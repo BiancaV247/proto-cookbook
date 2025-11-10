@@ -1,6 +1,10 @@
-thumbnail: thumbnail.png
+thumbnail: USGS_logo.png
 tags:
   domains:
-    - sampledomain
+    - flooding hazards 
+    - landslides
   packages:
-    - samplepackage
+    - matplotlib
+    - cartopy
+    - numpy
+    - pandas
